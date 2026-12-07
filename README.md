@@ -13,7 +13,7 @@ LangChain pipelines, and OpenAI, Anthropic and Gemini integrations.
 
 ### Featured
 
-- [**urdu-llm-eval**](https://github.com/HamzaMuhammad867/urdu-llm-eval): how well do open LLMs answer questions in Urdu, Roman Urdu and Arabic? *(in progress)*
+- [**urdu-llm-eval**](https://github.com/HamzaMuhammad867/urdu-llm-eval): how well do open LLMs answer questions in Urdu, Roman Urdu and Arabic? Three models tested: all score 97% in English, but only 50–80% in Roman Urdu.
 - [**guestflow**](https://github.com/HamzaMuhammad867/guestflow): full-stack hotel operations service with .NET 8, React, Redis caching, Terraform on Azure and full test coverage
 
 📫 hamzamuhammad867@gmail.com · [LinkedIn](https://www.linkedin.com/in/mhamza867)
