@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Hamza Jamil 👋
 
-<!--
-**HamzaMuhammad867/HamzaMuhammad867** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer in Dubai building LLM agents, NLP chatbots and AI automation.
+7+ years across software engineering, enterprise SaaS and project delivery · PMP.
 
-Here are some ideas to get you started:
+**Interests:** LLM evaluation and factuality, hallucination in multi-step agents,
+and NLP for Urdu, Arabic and code-mixed text.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Work:** multi-channel AI chatbots (WhatsApp, Telegram, Instagram) with MCP-based tools,
+LangChain pipelines, and OpenAI, Anthropic and Gemini integrations.
+
+**Stack:** Python · FastAPI · Node.js · TypeScript · React · .NET · PostgreSQL · Redis · Docker · Azure
+
+### Featured
+
+- [**urdu-llm-eval**](https://github.com/HamzaMuhammad867/urdu-llm-eval): how well do open LLMs answer questions in Urdu, Roman Urdu and Arabic? *(in progress)*
+- [**guestflow**](https://github.com/HamzaMuhammad867/guestflow): full-stack hotel operations service with .NET 8, React, Redis caching, Terraform on Azure and full test coverage
+
+📫 hamzamuhammad867@gmail.com · [LinkedIn](https://www.linkedin.com/in/mhamza867)
