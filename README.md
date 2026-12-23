@@ -7,13 +7,13 @@
 
 ## About me
 
-<img src="./assets/player-card.svg" width="100%" alt="About me: Hamza Jamil, Technical Project Manager (PMP) at Zainlee, Dubai, in animated colour ASCII. In tech since 2019, 40+ projects shipped, 7+ years building, PMP certified 2026."/>
+<img src="./assets/player-card.svg" width="100%" alt="About me: Hamza Jamil, Technical Project Manager (PMP), formerly at Zainlee, Dubai, in animated colour ASCII. In tech since 2019, 40+ projects shipped, 7+ years building, PMP certified 2026."/>
 
 <sub>PMP®-certified AI product and engineering leader with 7+ years delivering web applications, SaaS platforms and AI solutions for UAE and international clients.</sub>
 
 <br/><br/>
 
-<img src="./assets/cutscene.svg" width="100%" alt="Illustrated Hamza coding on a laptop while his code streams onto a glass board, where his career types itself: Software Project Manager at Zainlee (2024 to now), Software Design Engineer at Teresol, Web Developer and Team Lead at Solutions Player, Project Manager IT Ops at Army Burn Hall College; then key wins and credentials: PMP, B.Sc. IT, stack and languages."/>
+<img src="./assets/cutscene.svg" width="100%" alt="Illustrated Hamza coding on a laptop while his code streams onto a glass board, where his career types itself: Software Project Manager at Zainlee (2024 to 2026), Software Design Engineer at Teresol, Web Developer and Team Lead at Solutions Player, Project Manager IT Ops at Army Burn Hall College; then key wins and credentials: PMP, B.Sc. IT, stack and languages."/>
 
 
 <br/><br/>
@@ -57,7 +57,7 @@
 
 ## What I'm up to
 
-<img src="./assets/dialog.svg" width="100%" alt="Daily quests checklist and a four-page dialog: I don't just manage projects, I ship them; Software Project Manager at Zainlee; my stack; open to new quests in Dubai."/>
+<img src="./assets/dialog.svg" width="100%" alt="Daily quests checklist and a four-page dialog: I don't just manage projects, I ship them; Software Project Manager at Zainlee from 2024 to 2026; my stack; open to new quests in Dubai."/>
 
 <br/><br/>
 
