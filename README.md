@@ -13,7 +13,7 @@
 
 <br/><br/>
 
-<img src="./assets/cutscene.svg" width="100%" alt="Illustrated Hamza coding on a laptop while his code streams onto a glass board, where his career types itself: Software Project Manager at Zainlee (2024 to 2026), Software Design Engineer at Teresol, Web Developer and Team Lead at Solutions Player, Project Manager IT Ops at Army Burn Hall College; then key wins and credentials: PMP, B.Sc. IT, stack and languages."/>
+<img src="./assets/cutscene.svg" width="100%" alt="Illustrated Hamza coding on a laptop: his code editor appears on a frosted glass board first, then his career types itself: Software Project Manager at Zainlee (2024 to 2026), Software Design Engineer at Teresol, Web Developer and Team Lead at Solutions Player, Project Manager IT Ops at Army Burn Hall College; then key wins and credentials: PMP, B.Sc. IT, stack and languages."/>
 
 
 <br/><br/>
