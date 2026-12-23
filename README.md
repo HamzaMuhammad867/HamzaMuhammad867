@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- PRESS START: the chalkboard intro -->
-<a href="https://hamzajamil-pmp.vercel.app"><img src="./assets/hero-chalkboard.svg" width="100%" alt="Hamza Jamil writes his name on a chalkboard: @HamzaMuhammad867, Dubai. I don't just manage projects. I ship them. PMP certified."/></a>
+<a href="https://hamzajamil-pmp.vercel.app"><img src="./assets/hero-chalkboard.svg" width="100%" alt="Illustrated Hamza points at a chalkboard where his name is written in chalk: Hamza Jamil, @HamzaMuhammad867. I don't just manage projects, I ship them."/></a>
 
 <br/><br/>
 
 ## About me
 
-<img src="./assets/player-card.svg" width="100%" alt="Player card: Hamza Jamil, Technical Project Manager, AI Engineer and Full Stack developer in Dubai. Zainlee Technologies, 7+ years, 40+ projects shipped, PMP certified, English and Urdu."/>
+<img src="./assets/player-card.svg" width="100%" alt="About me: Hamza Jamil, Technical Project Manager (PMP) at Zainlee, Dubai. In tech since 2019, 40+ projects shipped, 7+ years building, PMP certified 2026."/>
 
 <sub>Technical Project Manager (PMP®) and AI engineer in Dubai. 7+ years delivering enterprise SaaS, AI agents and automation, with hands-on Node.js, Python, .NET and React.</sub>
 
@@ -15,7 +15,7 @@
 
 ## Me, in ASCII
 
-<img src="./assets/me-ascii.svg" width="100%" alt="Hamza in animated colour ASCII art: he blinks and breathes while his skills appear beside him: PMP, AI agents, MCP, LangChain, Node.js, Python, .NET 8, React, Azure, Terraform."/>
+<img src="./assets/me-ascii.svg" width="100%" alt="Terminal window hamza.ascii: Hamza in colour ASCII art beside a giant ASCII word cycling through his skills: PMP, AI, Node, Python, .NET, React."/>
 
 <sub>Every pixel here is a coloured text character. No video, no GIF: just text inside an SVG.</sub>
 
@@ -23,7 +23,7 @@
 
 ## Skills
 
-<img src="./assets/skill-tree.svg" width="100%" alt="Skill tree. Delivery: PMP, Scrum and hybrid, Jira, risk and budget, stakeholders. AI and automation: AI agents and MCP, LangChain, OpenAI, Claude, Gemini, chatbots, process automation. Engineering: Node.js, Python and FastAPI, .NET 8, React and Next.js, PostgreSQL and Redis. Cloud and IT: Azure and AWS, Docker and Terraform, GitHub Actions, Microsoft 365 and Zoho, networks and security."/>
+<img src="./assets/skill-tree.svg" width="100%" alt="Skill tree constellation. Delivery: PMP, Scrum, Jira, risk and budget, stakeholders, roadmaps. AI and automation: OpenAI, Claude, Gemini, LangChain, MCP, chatbots. Build and cloud: Node.js, Python, .NET, React, Docker, AWS, PostgreSQL."/>
 
 <br/><br/>
 
@@ -42,7 +42,7 @@
 
 ## Achievements
 
-<img src="./assets/achievements.svg" width="100%" alt="Achievements: 7+ years shipping software, 40+ projects delivered, 6+ enterprise launches ahead of schedule, 30% faster rollouts, 40% higher platform adoption, PMP certified October 2026."/>
+<img src="./assets/achievements.svg" width="100%" alt="Trophy room, gamerscore 675: Certified, Veteran, Quest Hoarder, Speedrunner, Budget Keeper, Fast Travel, Crowd Pleaser, Polyglot, and one hidden achievement."/>
 
 <a href="https://www.credly.com/badges/a06035dd-7807-4182-8dcf-40117b003f98"><img src="https://img.shields.io/badge/PMP%C2%AE-Verify%20on%20Credly-e3262c?style=for-the-badge&logo=credly&logoColor=white" alt="Verify my PMP certification on Credly"/></a>
 
@@ -50,7 +50,7 @@
 
 ## What I'm up to
 
-<img src="./assets/dialog.svg" width="100%" alt="Hamza: Welcome, traveler! I'm Hamza, PMP project manager and AI engineer in Dubai. I lead SaaS and AI delivery at Zainlee, and on side quests I test LLMs in Urdu. Daily quests: plan, build, test, ship, repeat."/>
+<img src="./assets/dialog.svg" width="100%" alt="Daily quests: plan, build, test and ship done, repeat in progress. Hamza says: I don't just manage projects, I ship them: SaaS, AI agents and cinematic websites."/>
 
 <br/><br/>
 
@@ -65,7 +65,7 @@
 
 ## Contact
 
-<a href="https://hamzajamil-pmp.vercel.app"><img src="./assets/save-point.svg" width="100%" alt="Save point: let's build something together. hamzajamil-pmp.vercel.app"/></a>
+<a href="https://hamzajamil-pmp.vercel.app"><img src="./assets/save-point.svg" width="100%" alt="Save point on a retro TV: your progress has been saved. Let's build something together."/></a>
 
 <a href="mailto:hamzamuhammad867@gmail.com"><img src="https://img.shields.io/badge/Email-e3262c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/mhamza867"><img src="https://img.shields.io/badge/LinkedIn-ff5a3c?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -85,10 +85,11 @@ Every card above is an animated SVG I generated with Python: CSS keyframes, with
 
 | Piece | Trick |
 |---|---|
-| Chalkboard | Name glyphs turned into paths, drawn stroke by stroke, with a chalk-grain SVG filter |
-| ASCII me | My photo as about 4,500 coloured characters, with a blink, breathing, glitch slices and a scanline |
-| Skill tree, trophies, dialog | Pop-in nodes, rolling digit counters and typewriter text, all in pure SVG |
-| Cartridges | Each one is its own SVG inside a link, so every project is clickable |
+| Chalkboard | An illustrated me beside a wooden chalkboard; my name's glyphs are drawn stroke by stroke with a chalk-grain filter, and embers drift across the slate |
+| ASCII me | My photo as coloured text in a terminal window, beside giant ASCII skill words that cycle every two seconds |
+| Skill tree, trophies, quests | A glowing constellation of tech icons, an achievement toast with gamerscore, and a quest log with typewriter dialog, all in pure SVG |
+| Cartridges | Level-style game carts with project images; each one is its own SVG inside a link, so every project is clickable |
+| Save point | A retro CRT TV with scanlines and a menu cursor that steps through my contact details |
 | City and snake | Two GitHub Actions redraw them daily from my contribution graph, in the same ember palette |
 
 </details>
