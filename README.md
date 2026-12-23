@@ -13,7 +13,7 @@
 
 <br/><br/>
 
-<img src="./assets/cutscene.svg" width="100%" alt="Illustrated Hamza beside a glass board where his career types itself in neon: Software Project Manager at Zainlee (2024 to now), Software Design Engineer at Teresol, Web Developer and Team Lead at Solutions Player, Project Manager IT Ops at Army Burn Hall College; then key wins and credentials: PMP, B.Sc. IT, valid UAE visa."/>
+<img src="./assets/cutscene.svg" width="100%" alt="Illustrated Hamza coding on a laptop while his code streams onto a glass board, where his career types itself: Software Project Manager at Zainlee (2024 to now), Software Design Engineer at Teresol, Web Developer and Team Lead at Solutions Player, Project Manager IT Ops at Army Burn Hall College; then key wins and credentials: PMP, B.Sc. IT, stack and languages."/>
 
 
 <br/><br/>
@@ -22,13 +22,12 @@
 
 <img src="./assets/me-ascii.svg" width="100%" alt="Hamza in animated colour ASCII art: he blinks and breathes while his skills appear beside him: PMP, AI agents, MCP, LangChain, Node.js, Python, .NET 8, React, Azure, Terraform."/>
 
-<sub>Every pixel here is a coloured text character. No video, no GIF: just text inside an SVG.</sub>
 
 <br/><br/>
 
 ## Skills
 
-<img src="./assets/skill-tree.svg" width="100%" alt="Skill tree constellation with 49 skills in five clusters: delivery, AI and automation, backend, frontend, and cloud, DevOps and data."/>
+<img src="./assets/skill-tree.svg" width="100%" alt="Skill tree constellation with 25 skills in five colourful clusters: delivery, AI and automation, backend, frontend, and cloud and data."/>
 
 <br/><br/>
 
@@ -45,7 +44,6 @@
 <a href="https://hamzajamil-pmp.vercel.app/#work"><img src="./assets/carts/jobhunter.svg" width="32%" alt="Job Hunter AI (personal product, in progress)"/></a>
 <a href="https://hamzajamil-pmp.vercel.app/#work"><img src="./assets/carts/clients.svg" width="32%" alt="40+ client web platforms, 2019 to 2023"/></a>
 
-<sub>Click a cartridge to open it. Client projects open as case studies on my portfolio; their code is private.</sub>
 
 <br/><br/>
 
@@ -59,7 +57,7 @@
 
 ## What I'm up to
 
-<img src="./assets/dialog.svg" width="100%" alt="Daily quests checklist and a four-page dialog: I don't just manage projects, I ship them; Software Project Manager at Zainlee; my stack; valid UAE visa, immediate joiner."/>
+<img src="./assets/dialog.svg" width="100%" alt="Daily quests checklist and a four-page dialog: I don't just manage projects, I ship them; Software Project Manager at Zainlee; my stack; open to new quests in Dubai."/>
 
 <br/><br/>
 
@@ -68,7 +66,6 @@
 <img src="./profile-3d-contrib/profile-ember.svg" width="100%" alt="3D contribution city"/>
 <img src="https://raw.githubusercontent.com/HamzaMuhammad867/HamzaMuhammad867/output/snake-ember.svg" width="100%" alt="A snake eating my contribution graph"/>
 
-<sub>Both rebuild every day from my real contributions.</sub>
 
 <br/><br/>
 
