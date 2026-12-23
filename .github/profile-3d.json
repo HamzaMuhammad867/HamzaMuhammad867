@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-ember.svg",
+  "backgroundColor": "#0b0606",
+  "foregroundColor": "#f1e8e2",
+  "strongColor": "#ff5a3c",
+  "weakColor": "#a8968e",
+  "radarColor": "#e3262c",
+  "growingAnimation": true,
+  "contribColors": ["#1a0d0b", "#4a1410", "#8c1c16", "#c8231f", "#ff5a3c"]
+}
