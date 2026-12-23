@@ -15,7 +15,7 @@
 
 ## Me, in ASCII
 
-<img src="./assets/me-ascii.svg" width="100%" alt="Terminal window hamza.ascii: Hamza in colour ASCII art beside a giant ASCII word cycling through his skills: PMP, AI, Node, Python, .NET, React."/>
+<img src="./assets/me-ascii.svg" width="100%" alt="Hamza in animated colour ASCII art: he blinks and breathes while his skills appear beside him: PMP, AI agents, MCP, LangChain, Node.js, Python, .NET 8, React, Azure, Terraform."/>
 
 <sub>Every pixel here is a coloured text character. No video, no GIF: just text inside an SVG.</sub>
 
@@ -86,7 +86,7 @@ Every card above is an animated SVG I generated with Python: CSS keyframes, with
 | Piece | Trick |
 |---|---|
 | Chalkboard | An illustrated me beside a wooden chalkboard; my name's glyphs are drawn stroke by stroke with a chalk-grain filter, and embers drift across the slate |
-| ASCII me | My photo as coloured text in a terminal window, beside giant ASCII skill words that cycle every two seconds |
+| ASCII me | My photo as about 4,500 coloured characters, with a blink, breathing, glitch slices and a scanline, while my skills appear beside me |
 | Skill tree, trophies, quests | A glowing constellation of tech icons, an achievement toast with gamerscore, and a quest log with typewriter dialog, all in pure SVG |
 | Cartridges | Level-style game carts with project images; each one is its own SVG inside a link, so every project is clickable |
 | Save point | A retro CRT TV with scanlines and a menu cursor that steps through my contact details |
